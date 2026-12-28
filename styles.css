@@ -1,0 +1,81 @@
+/* DnD Converter — sidebar panel styles */
+
+.dnd-converter {
+    padding: 12px 14px;
+}
+
+.dnd-converter h4 {
+    margin: 0 0 12px 0;
+}
+
+.dnd-converter hr {
+    border: none;
+    border-top: 1px solid var(--background-modifier-border);
+    margin: 12px 0;
+}
+
+.dnd-conv-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.dnd-conv-money {
+    margin-top: 8px;
+    align-items: flex-start;
+}
+
+.dnd-conv-money .dnd-conv-label {
+    display: block;
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+.dnd-conv-more {
+    margin: 4px 0 10px;
+}
+
+.dnd-conv-more summary {
+    cursor: pointer;
+    color: var(--text-muted);
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+.dnd-conv-more[open] summary {
+    margin-bottom: 10px;
+}
+
+.dnd-conv-col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.dnd-conv-money .dnd-conv-swap {
+    margin-top: 2px;
+}
+
+.dnd-conv-label {
+    white-space: nowrap;
+    font-size: 0.85em;
+    color: var(--text-muted);
+    min-width: 64px;
+}
+
+.dnd-conv-input {
+    width: 100%;
+    min-width: 0;
+}
+
+.dnd-conv-select {
+    width: 100%;
+    min-width: 0;
+}
+
+.dnd-conv-swap {
+    flex: none;
+}

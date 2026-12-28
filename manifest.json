@@ -1,0 +1,9 @@
+{
+  "id": "dnd-converter",
+  "name": "DnD Converter",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "D&D converter in the right sidebar: feet↔meters, miles↔km, pounds↔kg, coins (copper/silver/electrum/gold/platinum). Live conversion as you type.",
+  "author": "vromash",
+  "isDesktopOnly": false
+}
